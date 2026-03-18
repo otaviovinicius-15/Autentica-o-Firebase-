@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "usuarios": {
+      "$uid": {
+        ".read": "auth.uid === $uid",
+        ".write": "auth.uid === $uid"
+      }
+    },
+    "chamados": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      ".indexOn": "userId"
+    },
+    "comentarios": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
+  }
+}

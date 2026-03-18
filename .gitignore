@@ -1,0 +1,17 @@
+# Dependencies
+/node_modules
+
+# Firebase config
+js/firebase-config.js
+
+# Build output
+/dist
+/build
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+!/.env.example
